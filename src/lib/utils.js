@@ -1,6 +1,8 @@
 import { clsx } from "clsx";
-import { twMerge } from "tailwind-merge";
+import { extendTailwindMerge } from "tailwind-merge";
 
-export function cn(...inputs) {
-  return twMerge(clsx(inputs));
-}
+const twMerge = extendTailwindMerge({
+  extend: { theme: { radius: ["control", "card"], shadow: ["card", "pop", "button"] } },
+});
+
+export const cn = (...inputs) => twMerge(clsx(inputs));

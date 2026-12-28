@@ -2,11 +2,11 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const badgeVariants = {
-  default: "border-transparent bg-primary text-text-on-primary hover:bg-primary-hover",
-  secondary: "border-transparent bg-bg-element text-text-main hover:bg-border-light",
-  destructive: "border-transparent bg-error text-text-on-primary hover:opacity-90",
-  outline: "text-text-main border-border-light",
-  success: "border-transparent bg-success text-white hover:opacity-90",
+  default: "border-transparent bg-primary text-on-primary hover:bg-primary-hover",
+  secondary: "border-transparent bg-muted text-fg hover:bg-line",
+  destructive: "border-transparent bg-danger text-on-danger hover:opacity-90",
+  outline: "text-fg border-line",
+  success: "border-transparent bg-success text-on-success hover:opacity-90",
 };
 
 const Badge = React.forwardRef(function Badge(

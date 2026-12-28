@@ -1,0 +1,19 @@
+/* ÚNICO ARQUIVO A EDITAR EM CADA PROJETO.
+   light-dark(claro, escuro) define os dois temas na mesma linha. */
+:root {
+  --brand: light-dark(#5b2eff, #9d85ff);
+  --on-brand: light-dark(#ffffff, #14082e);
+  --neutral: #6d5f99;            /* tinge fundos, bordas e textos */
+  --success: light-dark(#0f7a4a, #43d692);
+  --on-success: light-dark(#ffffff, #04210f);
+  --danger: light-dark(#c8183f, #ff7b93);
+  --on-danger: light-dark(#ffffff, #2b030c);
+
+  --radius: 0.75rem;
+  --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque", var(--font-body);
+}
+
+/* Paletas extras (opcional): <html data-palette="oceano"> */
+:root[data-palette="oceano"] { --brand: light-dark(#006b75, #4fd1dc); --on-brand: light-dark(#fff, #022326); --neutral: #4f7580; }
+:root[data-palette="brasa"]  { --brand: light-dark(#b83a0c, #ff9466); --on-brand: light-dark(#fff, #2b0d02); --neutral: #86695c; }

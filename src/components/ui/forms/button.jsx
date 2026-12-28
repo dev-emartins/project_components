@@ -2,19 +2,19 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = {
-  default: "bg-primary text-text-on-primary hover:bg-primary-hover shadow-shadow-sm",
-  destructive: "bg-error text-text-on-primary hover:opacity-90 shadow-shadow-sm",
-  outline: "border border-border-light bg-bg-surface text-text-main hover:bg-bg-element",
-  secondary: "bg-bg-element text-text-main hover:bg-border-light",
-  ghost: "text-text-main hover:bg-bg-element",
+  default: "bg-primary text-on-primary hover:bg-primary-hover shadow-button",
+  destructive: "bg-danger text-on-danger hover:opacity-90 shadow-button",
+  outline: "border border-line bg-surface text-fg hover:bg-muted",
+  secondary: "bg-muted text-fg hover:bg-line",
+  ghost: "text-fg hover:bg-muted",
   link: "text-primary underline-offset-4 hover:underline",
 };
 
 const buttonSizes = {
-  default: "h-9 px-4 py-2",
-  sm: "h-8 rounded-md px-3 text-xs",
-  lg: "h-10 rounded-md px-8",
-  icon: "h-9 w-9",
+  default: "h-10 px-5",
+  sm: "h-8 rounded-control px-3 text-xs",
+  lg: "h-12 px-8 text-base",
+  icon: "size-10",
 };
 
 const Spinner = () => (
@@ -48,8 +48,8 @@ const Button = React.forwardRef(function Button(
       disabled={isDisabled}
       aria-busy={isLoading || undefined}
       className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-md text-sm font-medium transition-colors",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-border-focus focus-visible:ring-offset-2 focus-visible:ring-offset-bg-main",
+        "inline-flex items-center justify-center gap-2 rounded-control text-sm font-semibold transition active:translate-y-px",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-border-focus focus-visible:ring-offset-2 focus-visible:ring-offset-background",
         "disabled:pointer-events-none disabled:opacity-50",
         buttonVariants[variant],
         buttonSizes[size],

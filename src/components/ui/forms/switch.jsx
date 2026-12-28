@@ -19,8 +19,8 @@ const Switch = React.forwardRef(function Switch(
     <label
       className={cn(
         "relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full border border-transparent transition-colors",
-        "focus-within:outline-none focus-within:ring-2 focus-within:ring-border-focus focus-within:ring-offset-2 focus-within:ring-offset-bg-main",
-        isChecked ? "bg-primary" : "bg-border-light",
+        "focus-within:outline-none focus-within:ring-2 focus-within:ring-border-focus focus-within:ring-offset-2 focus-within:ring-offset-background",
+        isChecked ? "bg-primary" : "bg-line",
         disabled && "cursor-not-allowed opacity-50",
         className
       )}
@@ -29,7 +29,7 @@ const Switch = React.forwardRef(function Switch(
       <span
         aria-hidden="true"
         className={cn(
-          "pointer-events-none inline-block h-5 w-5 rounded-full bg-white shadow-shadow-sm transition-transform duration-200 ease-out",
+          "pointer-events-none inline-block h-5 w-5 rounded-full bg-white shadow-card transition-transform duration-200 ease-out",
           isChecked ? "translate-x-5.5" : "translate-x-0.5"
         )}
       />

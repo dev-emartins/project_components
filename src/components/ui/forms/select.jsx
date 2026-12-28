@@ -1,4 +1,5 @@
 import * as React from "react";
+import { onListKeys } from "@/lib/keyboard";
 import { cn } from "@/lib/utils";
 
 const SelectContext = React.createContext(null);
@@ -57,9 +58,9 @@ const SelectTrigger = React.forwardRef(function SelectTrigger({ className, child
   const ctx = useSelectContext();
   const display = children !== undefined && children !== null && children !== "" ? children : ctx.currentLabel !== undefined ? ctx.currentLabel : ctx.placeholder;
   return (
-    <button ref={ref} type="button" disabled={ctx.disabled} onClick={() => ctx.setOpen((o) => !o)} aria-haspopup="listbox" aria-expanded={ctx.open} data-state={ctx.open ? "open" : "closed"} className={cn("flex h-9 w-full items-center justify-between gap-2 rounded-md border border-border-light bg-bg-surface px-3 py-1 text-sm text-text-main transition-colors", "focus-visible:border-border-focus focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-border-focus focus-visible:ring-offset-1 focus-visible:ring-offset-bg-main", "disabled:cursor-not-allowed disabled:opacity-50", className)} {...props}>
-      <span className={cn("truncate text-left", !ctx.currentLabel && children === undefined && "text-text-disabled")}>{display}</span>
-      <svg className={cn("h-4 w-4 shrink-0 text-text-muted transition-transform duration-200", ctx.open && "rotate-180")} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+    <button ref={ref} type="button" disabled={ctx.disabled} onClick={() => ctx.setOpen((o) => !o)} aria-haspopup="listbox" aria-expanded={ctx.open} data-state={ctx.open ? "open" : "closed"} className={cn("flex h-10 w-full items-center justify-between gap-2 rounded-control border border-line bg-surface px-3 py-1 text-sm text-fg transition-colors", "focus-visible:border-border-focus focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-border-focus focus-visible:ring-offset-1 focus-visible:ring-offset-background", "disabled:cursor-not-allowed disabled:opacity-50", className)} {...props}>
+      <span className={cn("truncate text-left", !ctx.currentLabel && children === undefined && "text-fg-subtle")}>{display}</span>
+      <svg className={cn("h-4 w-4 shrink-0 text-fg-muted transition-transform duration-200", ctx.open && "rotate-180")} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
         <path d="m6 9 6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     </button>
@@ -69,7 +70,7 @@ const SelectTrigger = React.forwardRef(function SelectTrigger({ className, child
 const SelectContent = React.forwardRef(function SelectContent({ className, children, ...props }, ref) {
   const ctx = useSelectContext();
   return (
-    <div ref={ref} role="listbox" data-state={ctx.open ? "open" : "closed"} className={cn("absolute left-0 right-0 z-50 mt-1 max-h-60 overflow-auto rounded-md border border-border-light bg-bg-surface p-1 shadow-shadow-md", !ctx.open && "hidden", className)} {...props}>{children}</div>
+    <div ref={ref} role="listbox" onKeyDown={(e) => onListKeys(e, "[role=option]")} data-state={ctx.open ? "open" : "closed"} className={cn("absolute left-0 right-0 z-50 mt-1 max-h-60 overflow-auto rounded-control border border-line bg-surface p-1 shadow-pop", !ctx.open && "hidden", className)} {...props}>{children}</div>
   );
 });
 
@@ -81,7 +82,7 @@ const SelectItem = React.forwardRef(function SelectItem({ className, value, chil
   }, [value]);
   const isSelected = ctx.value === value;
   return (
-    <div ref={ref} role="option" aria-selected={isSelected} tabIndex={-1} onClick={() => { if (ctx.disabled) return; ctx.setValue(value); }} className={cn("relative flex cursor-pointer select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm text-text-main outline-none transition-colors", "hover:bg-bg-element", isSelected && "bg-primary-light font-medium text-primary hover:bg-primary-light", ctx.disabled && "pointer-events-none opacity-50", className)} {...props}>
+    <div ref={ref} role="option" aria-selected={isSelected} tabIndex={0} onClick={() => { if (ctx.disabled) return; ctx.setValue(value); }} className={cn("relative flex cursor-pointer select-none items-center gap-2 rounded-sm px-2 py-1.5 text-sm text-fg outline-none transition-colors", "hover:bg-muted", isSelected && "bg-primary-soft font-medium text-primary hover:bg-primary-soft", ctx.disabled && "pointer-events-none opacity-50", className)} {...props}>
       <span className="flex-1 truncate">{children}</span>
       {isSelected && (
         <svg className="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">

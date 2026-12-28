@@ -14,7 +14,7 @@ const Checkbox = React.forwardRef(({ className, checked, defaultChecked, onCheck
   };
 
   return (
-    <label className={cn("relative inline-flex h-4 w-4 shrink-0 cursor-pointer items-center justify-center rounded-sm border border-border-light bg-bg-surface transition-colors focus-within:ring-2 focus-within:ring-border-focus focus-within:ring-offset-1", isChecked && "bg-primary border-primary text-text-on-primary", disabled && "cursor-not-allowed opacity-50", className)}>
+    <label className={cn("relative inline-flex h-4 w-4 shrink-0 cursor-pointer items-center justify-center rounded-sm border border-line bg-surface transition-colors focus-within:ring-2 focus-within:ring-border-focus focus-within:ring-offset-1", isChecked && "bg-primary border-primary text-on-primary", disabled && "cursor-not-allowed opacity-50", className)}>
       <input type="checkbox" ref={ref} checked={isChecked} onChange={handleChange} disabled={disabled} className="peer sr-only" {...props} />
       <Check className={cn("h-3 w-3 transition-opacity", isChecked ? "opacity-100" : "opacity-0")} strokeWidth={3} />
     </label>
