@@ -79,7 +79,7 @@ function Demo() {
           <CardDescription>Altere as cores globais sem modificar os componentes.</CardDescription>
         </CardHeader>
         <CardContent className="flex flex-wrap gap-2">
-          {['violeta', 'oceano', 'brasa'].map((palette) => (
+          {['violeta', 'floresta', 'vinho', 'mostarda', 'lavanda', 'terracota', 'ceu', 'esmeralda', 'ameixa', 'rosa', 'ambar'].map((palette) => (
             <Button
               key={palette}
               variant="outline"

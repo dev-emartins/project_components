@@ -1,7 +1,7 @@
 export function getThemeCookie() {
-  if (typeof document === "undefined") return "light";
+  if (typeof document === "undefined") return "system";
   const saved = document.cookie.match(/(?:^| )theme=([^;]+)/)?.[1];
-  return saved ?? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  return ["light", "dark", "system"].includes(saved) ? saved : "system";
 }
 
 export function setThemeCookie(theme) {

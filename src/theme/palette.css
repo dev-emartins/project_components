@@ -15,5 +15,63 @@
 }
 
 /* Paletas extras (opcional): <html data-palette="oceano"> */
-:root[data-palette="oceano"] { --brand: light-dark(#006b75, #4fd1dc); --on-brand: light-dark(#fff, #022326); --neutral: #4f7580; }
-:root[data-palette="brasa"]  { --brand: light-dark(#b83a0c, #ff9466); --on-brand: light-dark(#fff, #2b0d02); --neutral: #86695c; }
+:root[data-palette="floresta"] {
+  --brand:     light-dark(#1a6b3c, #6ee7a0);
+  --on-brand:  light-dark(#ffffff, #052e16);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#0a0f0c, #000000);
+}
+:root[data-palette="vinho"] {
+  --brand:     light-dark(#8b1a4a, #f472b6);
+  --on-brand:  light-dark(#ffffff, #3b0517);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#0f0a0d, #000000);
+}
+:root[data-palette="mostarda"] {
+  --brand:     light-dark(#946200, #fbbf24);
+  --on-brand:  light-dark(#ffffff, #2b1a00);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#0f0d08, #000000);
+}
+:root[data-palette="lavanda"] {
+  --brand:     light-dark(#6d28d9, #c4b5fd);
+  --on-brand:  light-dark(#ffffff, #1e0b4a);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#0c0a12, #000000);
+}
+:root[data-palette="terracota"] {
+  --brand:     light-dark(#a83e24, #fb923c);
+  --on-brand:  light-dark(#ffffff, #2b0f05);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#0f0b09, #000000);
+}
+:root[data-palette="ceu"] {
+  --brand:     light-dark(#0369a1, #7dd3fc);
+  --on-brand:  light-dark(#ffffff, #082f49);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#080c10, #000000);
+}
+:root[data-palette="esmeralda"] {
+  --brand:     light-dark(#047857, #6ee7b7);
+  --on-brand:  light-dark(#ffffff, #022c22);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#080f0c, #000000);
+}
+:root[data-palette="ameixa"] {
+  --brand:     light-dark(#7e22ce, #d8b4fe);
+  --on-brand:  light-dark(#ffffff, #2e0a4a);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#0c0a10, #000000);
+}
+:root[data-palette="rosa"] {
+  --brand:     light-dark(#be185d, #f9a8d4);
+  --on-brand:  light-dark(#ffffff, #4a0a25);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#100a0d, #000000);
+}
+:root[data-palette="ambar"] {
+  --brand:     light-dark(#b45309, #fcd34d);
+  --on-brand:  light-dark(#ffffff, #2b1500);
+  --neutral:   light-dark(#6b7280, #9ca3af);
+  --black:     light-dark(#100d08, #000000);
+}
