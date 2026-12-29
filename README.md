@@ -116,3 +116,7 @@ Antes de finalizar uma alteração, execute:
 npm run lint
 npm run build
 ```
+
+## Licença
+
+Este projeto está licenciado sob a [GNU General Public License v3.0](./LICENSE).
